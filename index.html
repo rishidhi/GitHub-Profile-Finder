@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Profile Finder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-950 text-white min-h-screen flex items-center justify-center">
+
+  <div class="w-full max-w-lg bg-gray-900 rounded-2xl shadow-xl p-8">
+
+    <!-- Header -->
+    <h1 class="text-3xl font-semibold text-center mb-8 tracking-tight">
+      GitHub Profile Finder
+    </h1>
+
+    <!-- Search Bar -->
+    <div class=" flex gap-3 mb-8">
+      <input 
+        type="text" 
+        placeholder="Enter GitHub username..."
+        class=" usernameinp flex-1 px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500 transition"
+      />
+      <button 
+        class=" search bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-medium transition shadow-md"
+      >
+        Search
+      </button>
+    </div>
+
+    <!-- Profile Card (Static Example) -->
+     <div class="card bg-gray-800 rounded-2xl p-6 text-center border border-gray-700">
+
+      <!-- <img 
+        src="https://avatars.githubusercontent.com/u/9919?v=4" 
+        class="w-28 h-28 rounded-full mx-auto mb-4 border-4 border-blue-500"
+      />
+
+      <h2 class="text-xl font-semibold">GitHub</h2>
+      <p class="text-gray-400 text-sm mt-1">
+        How people build software.
+      </p> --> 
+
+      <!-- Stats -->
+      <!-- <div class="flex justify-between mt-6 text-sm">
+        <div>
+          <p class="text-lg font-bold">1000+</p>
+          <p class="text-gray-400">Repos</p>
+        </div>
+        <div>
+          <p class="text-lg font-bold">5000+</p>
+          <p class="text-gray-400">Followers</p>
+        </div>
+        <div>
+          <p class="text-lg font-bold">100</p>
+          <p class="text-gray-400">Following</p>
+        </div>
+      </div> -->
+
+      <!-- Button -->
+      <!-- <a href="#" 
+         class=" button2 inline-block mt-6 text-blue-400 hover:underline">
+        View Profile →
+      </a> -->
+
+    </div>
+
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
